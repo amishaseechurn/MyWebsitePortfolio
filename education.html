@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Education - Amisha</title>
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<!-- Custom CSS -->
+<link rel="stylesheet" href="style.css" />
+<style>
+  .timeline {
+    position: relative;
+    padding-left: 2rem;
+  }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(to bottom, #3b82f6, #10b981);
+    border-radius: 3px;
+  }
+  .timeline-item {
+    position: relative;
+    margin-bottom: 2.5rem;
+  }
+  .timeline-dot {
+    position: absolute;
+    left: -2.45rem;
+    top: 1.4rem;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #3b82f6;
+    border: 3px solid #fff;
+    box-shadow: 0 0 0 3px #3b82f6;
+    z-index: 1;
+  }
+  .subject-badge {
+    display: inline-block;
+    background: rgba(59, 130, 246, 0.08);
+    color: #1e40af;
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin: 4px 4px 4px 0;
+  }
+  .edu-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: rgba(59, 130, 246, 0.1);
+    color: #3b82f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+  }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg glass-nav fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-4" href="#">Amisha.<span class="text-primary">Dev</span></a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav gap-3">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Me</a></li>
+        <li class="nav-item"><a class="nav-link active" href="education.html">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="experience.html">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="certifications.html">Certifications</a></li>
+        <li class="nav-item"><a class="nav-link" href="awards.html">Awards</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Content -->
+<section class="container page-header">
+  <h1 class="page-title">Education</h1>
+  <p class="fs-5 text-secondary">My academic background and qualifications.</p>
+
+  <div class="row justify-content-center mt-5">
+    <div class="col-lg-9">
+      <div class="timeline">
+
+        <!-- University -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="card hover-card border-0 p-4">
+            <div class="d-flex align-items-start gap-4">
+              <div class="edu-icon">
+                <i class="fas fa-university"></i>
+              </div>
+              <div class="flex-grow-1 text-start">
+                <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                  <div>
+                    <h4 class="fw-bold mb-1">BSc (Hons) Software Engineering</h4>
+                    <p class="text-muted mb-1 fw-semibold">University of Mauritius</p>
+                  </div>
+                  <span class="badge bg-primary px-3 py-2" style="border-radius: 20px; font-size: 0.8rem;">Current</span>
+                </div>
+                <p class="text-secondary small mb-2"><i class="fas fa-calendar-alt me-1"></i> 2023 – Present &nbsp;|&nbsp; <i class="fas fa-map-marker-alt me-1"></i> Réduit, Mauritius</p>
+                <p class="text-secondary mb-0">Currently in my final year, specializing in software engineering principles, system design, databases, and modern application development.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- HSC -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="card hover-card border-0 p-4">
+            <div class="d-flex align-items-start gap-4">
+              <div class="edu-icon">
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <div class="flex-grow-1 text-start">
+                <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                  <div>
+                    <h4 class="fw-bold mb-1">Higher School Certificate (HSC) – Science</h4>
+                    <p class="text-muted mb-1 fw-semibold">Simadrée Virahsawmy State Secondary School</p>
+                  </div>
+                  <span class="badge bg-secondary px-3 py-2" style="border-radius: 20px; font-size: 0.8rem; background: rgba(100,116,139,0.15) !important; color: #475569;">Nov 2023</span>
+                </div>
+                <p class="text-secondary small mb-3"><i class="fas fa-calendar-alt me-1"></i> 2021 – 2023 &nbsp;|&nbsp; <i class="fas fa-map-marker-alt me-1"></i> Mauritius</p>
+                <div class="mb-2">
+                  <p class="fw-semibold mb-2 text-dark">Main Subjects:</p>
+                  <span class="subject-badge"><i class="fas fa-flask me-1"></i>Chemistry</span>
+                  <span class="subject-badge"><i class="fas fa-atom me-1"></i>Physics</span>
+                  <span class="subject-badge"><i class="fas fa-square-root-alt me-1"></i>Mathematics</span>
+                </div>
+                <div>
+                  <p class="fw-semibold mb-2 text-dark">Subsidiary:</p>
+                  <span class="subject-badge"><i class="fas fa-newspaper me-1"></i>General Paper</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SC -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="card hover-card border-0 p-4">
+            <div class="d-flex align-items-start gap-4">
+              <div class="edu-icon">
+                <i class="fas fa-school"></i>
+              </div>
+              <div class="flex-grow-1 text-start">
+                <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                  <div>
+                    <h4 class="fw-bold mb-1">School Certificate (SC) – Science</h4>
+                    <p class="text-muted mb-1 fw-semibold">Simadrée Virahsawmy State Secondary School</p>
+                  </div>
+                  <span class="badge bg-secondary px-3 py-2" style="border-radius: 20px; font-size: 0.8rem; background: rgba(100,116,139,0.15) !important; color: #475569;">May 2021</span>
+                </div>
+                <p class="text-secondary small mb-3"><i class="fas fa-calendar-alt me-1"></i> 2016 – 2021 &nbsp;|&nbsp; <i class="fas fa-map-marker-alt me-1"></i> Mauritius</p>
+                <p class="fw-semibold mb-2 text-dark">Subjects:</p>
+                <div>
+                  <span class="subject-badge"><i class="fas fa-leaf me-1"></i>Biology</span>
+                  <span class="subject-badge"><i class="fas fa-flask me-1"></i>Chemistry</span>
+                  <span class="subject-badge"><i class="fas fa-atom me-1"></i>Physics</span>
+                  <span class="subject-badge"><i class="fas fa-laptop-code me-1"></i>Computer Science</span>
+                  <span class="subject-badge"><i class="fas fa-calculator me-1"></i>Additional Mathematics</span>
+                  <span class="subject-badge"><i class="fas fa-square-root-alt me-1"></i>Mathematics</span>
+                  <span class="subject-badge"><i class="fas fa-book me-1"></i>English</span>
+                  <span class="subject-badge"><i class="fas fa-globe-europe me-1"></i>French</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <p class="mb-0">&copy; 2026 Amisha Seechurn</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
